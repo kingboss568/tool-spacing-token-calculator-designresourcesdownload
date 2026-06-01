@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spacing.designresourcesdownload.com/sitemap.xml
